@@ -1,0 +1,43 @@
+
+        .body{
+            text-align:center;
+
+        }
+        .section1{
+            background-color: aquamarine;
+            nav{
+                background-color: black;
+            }
+
+             a{
+                text-decoration: none;
+                color: aquamarine;
+                margin: 50px;
+                padding: 40px;
+             }
+            
+        }
+        h1{
+            background-color: aquamarine;
+            
+
+        }
+        ul{
+            background-color: aquamarine;
+            }
+
+        ol{
+            background-color: aquamarine;
+            }
+
+        
+        form{
+            background-color: aquamarine;
+        }
+
+        footer{
+            background-color: black;
+            color: white;
+        }
+       
+    
